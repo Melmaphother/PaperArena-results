@@ -39,7 +39,7 @@
 
 
 
-## Table B & C: Detailed Model Evaluation
+## Table B & C & D: Detailed Model Evaluation
 
 | **Base LLM**    | **Multiple Choice** |            |           | **Concise Answer** |            |           | **Open Answer** |            |           | **Average** |           |          |
 | --------------- | ------------------- | ---------- | --------- | ------------------ | ---------- | --------- | --------------- | ---------- | --------- | ----------- | --------- | -------- |
